@@ -1,0 +1,10 @@
+{
+  "name": "PRIME EVANILSON",
+  "short_name": "PRIME",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "description": "Acompanhamento pessoal de treino, medidas e hábitos."
+}
